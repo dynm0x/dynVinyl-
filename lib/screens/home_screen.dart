@@ -63,7 +63,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final titles = ['Home', 'Library', 'Search'];
+    
     return Scaffold(
       body: SafeArea(
         child: Column(
