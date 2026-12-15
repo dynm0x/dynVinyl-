@@ -1,0 +1,33 @@
+name: dyn_vinyl
+description: DYN Vinyl - offline music player.
+publish_to: "none"
+version: 0.0.1+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  just_audio: ^0.9.36
+  just_audio_background: ^0.0.1-beta.9
+  audio_service: ^0.18.15
+  on_audio_query: ^6.1.0
+  flutter_svg: ^2.0.10
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/dyn-vinyl-icon-v3.svg
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/dyn-vinyl-icon-v3.png
