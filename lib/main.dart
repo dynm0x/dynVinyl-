@@ -1,17 +1,18 @@
 import 'package:flutter/material.dart';
-import 'package:just_audio_background/just_audio_background.dart';
 
-import 'app.dart';
-
-Future<void> main() async {
-  WidgetsFlutterBinding.ensureInitialized();
-
-  await JustAudioBackground.init(
-    androidNotificationChannelId: 'com.dynvinyl.audio',
-    androidNotificationChannelName: 'DYN Vinyl Audio',
-    androidNotificationOngoing: true,
-    androidNotificationIcon: 'mipmap/ic_launcher',
+void main() {
+  runApp(
+    MaterialApp(
+      debugShowCheckedModeBanner: false,
+      home: Scaffold(
+        backgroundColor: Colors.black,
+        body: Center(
+          child: Text(
+            "Dyn Vinyl Works!",
+            style: TextStyle(color: Colors.white, fontSize: 30),
+          ),
+        ),
+      ),
+    ),
   );
-
-  runApp(const DynVinylApp());
 }
